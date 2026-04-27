@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inscricão</title>
+</head>
+
+<body>
+
+    <table cellspacing="10" cellpadding="10">
+        <tr>
+            <td><a href="index.html"><img src="imagens/logo.png" width="80"></a></td>
+            <td><a href="index.html">Início</a></td>
+            <td><a href="inscricao.html">Inscrição</a></td>
+            <td><a href="horarios.html">Horários</a></td>
+            <td><a href="contato.html">Contato</a></td>
+        </tr>
+    </table>
+
+
+    <h1>Formulário de Inscrição</h1>
+
+    <form method="get" action="https://escola.ifrs.edu/cadastro.php">
+        Nome Completo:<br>
+        <input type="text" name="nome" required><br><br>
+
+        Email:<br>
+        <input type="email" name="email" required><br><br>
+
+        Data de Nascimento:<br>
+        <input type="date" name="data" required><br><br>
+
+        Curso Desejado:<br>
+        <select name="curso" required>
+            <option value="V">Violão</option>
+            <option value="P">Piano</option>
+            <option value="B">Bateria</option>
+        </select><br><br>
+
+        Horário Preferido:<br>
+        <input type="radio" name="horario" value="manha" required> Manhã
+        <input type="radio" name="horario" value="tarde"> Tarde
+        <input type="radio" name="horario" value="noite"> Noite<br><br>
+
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </form>
+
+</body>
+
+</html>
